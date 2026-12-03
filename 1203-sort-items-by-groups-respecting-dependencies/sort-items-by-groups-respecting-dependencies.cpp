@@ -45,7 +45,7 @@ public:
                           vector<int>& group,
                           vector<vector<int>>& beforeItems) {
 
-        // STEP 1: Assign unique groups to ungrouped items
+        
 
         for(int i = 0; i < n; i++) {
 
@@ -55,7 +55,7 @@ public:
         }
 
 
-        // STEP 2: Create two graphs
+        
 
         vector<vector<int>> itemGraph(n);
         vector<vector<int>> groupGraph(m);
@@ -64,20 +64,20 @@ public:
         vector<int> groupIndegree(m, 0);
 
 
-        // STEP 3: Build both graphs
+        
 
-        // Prevent duplicate group edges
+        
         set<pair<int,int>> groupEdges;
 
         for(int i = 0; i < n; i++) {
 
             for(int prev : beforeItems[i]) {
 
-                // Item graph edge
+                
                 itemGraph[prev].push_back(i);
                 itemIndegree[i]++;
 
-                // Group graph edge
+                
                 if(group[prev] != group[i]) {
 
                     pair<int,int> edge = {
