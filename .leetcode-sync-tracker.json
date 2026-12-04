@@ -1,7 +1,8 @@
 {
   "synced_submission_ids": [
     "2208455825",
-    "2208462898"
+    "2208462898",
+    "2209108577"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -14,6 +15,15 @@
         "Graph Theory",
         "Topological Sort",
         "Directed Acyclic Graph"
+      ]
+    },
+    "first-matching-character-from-both-ends": {
+      "id": "3884",
+      "title": "First Matching Character From Both Ends",
+      "folderName": "3884-first-matching-character-from-both-ends",
+      "topics": [
+        "Two Pointers",
+        "String"
       ]
     }
   }
