@@ -2,7 +2,8 @@
   "synced_submission_ids": [
     "2208455825",
     "2208462898",
-    "2209108577"
+    "2209108577",
+    "2209832017"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -24,6 +25,16 @@
       "topics": [
         "Two Pointers",
         "String"
+      ]
+    },
+    "resulting-string-after-adjacent-removals": {
+      "id": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "folderName": "3561-resulting-string-after-adjacent-removals",
+      "topics": [
+        "String",
+        "Stack",
+        "Simulation"
       ]
     }
   }
