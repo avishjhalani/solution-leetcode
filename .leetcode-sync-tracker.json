@@ -5,7 +5,8 @@
     "2209108577",
     "2209832017",
     "2209832765",
-    "2210195991"
+    "2210195991",
+    "2210197510"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -43,6 +44,14 @@
       "id": "1211",
       "title": "Queries Quality and Percentage",
       "folderName": "1211-queries-quality-and-percentage",
+      "topics": [
+        "Database"
+      ]
+    },
+    "monthly-transactions-i": {
+      "id": "1193",
+      "title": "Monthly Transactions I",
+      "folderName": "1193-monthly-transactions-i",
       "topics": [
         "Database"
       ]
