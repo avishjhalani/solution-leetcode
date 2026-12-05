@@ -8,6 +8,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avishjhalani/solution-leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+## Database
+|  |
+| ------- |
+| [1211-queries-quality-and-percentage](https://github.com/avishjhalani/solution-leetcode/tree/main/1211-queries-quality-and-percentage) |
 ## Depth-First Search
 |  |
 | ------- |
