@@ -4,7 +4,8 @@
     "2208462898",
     "2209108577",
     "2209832017",
-    "2209832765"
+    "2209832765",
+    "2210195991"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -36,6 +37,14 @@
         "String",
         "Stack",
         "Simulation"
+      ]
+    },
+    "queries-quality-and-percentage": {
+      "id": "1211",
+      "title": "Queries Quality and Percentage",
+      "folderName": "1211-queries-quality-and-percentage",
+      "topics": [
+        "Database"
       ]
     }
   }
