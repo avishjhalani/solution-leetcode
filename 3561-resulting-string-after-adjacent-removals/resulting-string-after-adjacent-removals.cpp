@@ -1,21 +1,15 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int n=s.size();
-        stack<char>st;
-        st.push(s[0]);
-        string ans;
-        for(int i =1;i<n;i++){
-            if(!st.empty() && (st.top()+1==s[i]|| st.top() == s[i]+1 || st.top() == 'a' && s[i]=='z' || st.top()=='z' && s[i]=='a')){
-                st.pop();
+        string st = "";
+        for (char c : s) {
+            if (!st.empty() &&
+                (abs(c - st.back()) == 1 || abs(c - st.back()) == 25)) {
+                st.pop_back();
+            } else {
+                st.push_back(c);
             }
-            else st.push(s[i]);
         }
-        while(!st.empty()){
-            ans+=st.top();
-            st.pop();
-        }
-        reverse(begin(ans),end(ans));
-        return ans;
+        return st;
     }
 };
