@@ -26,6 +26,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avishjhalani/solution-leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -39,6 +43,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avishjhalani/solution-leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
@@ -54,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/avishjhalani/solution-leetcode/tree/main/3884-first-matching-character-from-both-ends) |
 ## Topological Sort
