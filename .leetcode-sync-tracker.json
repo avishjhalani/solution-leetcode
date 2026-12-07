@@ -7,7 +7,8 @@
     "2209832765",
     "2210195991",
     "2210197510",
-    "2210968132"
+    "2210968132",
+    "2211704659"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -68,6 +69,16 @@
         "Eulerian Circuit",
         "Eulerian Path",
         "Semi-Eulerian Graph"
+      ]
+    },
+    "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+      "id": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "folderName": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "topics": [
+        "String",
+        "Dynamic Programming",
+        "Greedy"
       ]
     }
   }
