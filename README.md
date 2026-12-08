@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -47,6 +48,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
