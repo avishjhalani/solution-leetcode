@@ -8,7 +8,8 @@
     "2210195991",
     "2210197510",
     "2210968132",
-    "2211704659"
+    "2211704659",
+    "2212037961"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -79,6 +80,15 @@
         "String",
         "Dynamic Programming",
         "Greedy"
+      ]
+    },
+    "minimum-average-difference": {
+      "id": "2256",
+      "title": "Minimum Average Difference",
+      "folderName": "2256-minimum-average-difference",
+      "topics": [
+        "Array",
+        "Prefix Sum"
       ]
     }
   }
