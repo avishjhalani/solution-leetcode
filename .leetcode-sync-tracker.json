@@ -9,7 +9,8 @@
     "2210197510",
     "2210968132",
     "2211704659",
-    "2212037961"
+    "2212037961",
+    "2213400724"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -89,6 +90,17 @@
       "topics": [
         "Array",
         "Prefix Sum"
+      ]
+    },
+    "match-substring-after-replacement": {
+      "id": "2301",
+      "title": "Match Substring After Replacement",
+      "folderName": "2301-match-substring-after-replacement",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "String Matching"
       ]
     }
   }
