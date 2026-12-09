@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -48,6 +49,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Hash Table
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -68,8 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/avishjhalani/solution-leetcode/tree/main/3884-first-matching-character-from-both-ends) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 ## Topological Sort
 |  |
 | ------- |
