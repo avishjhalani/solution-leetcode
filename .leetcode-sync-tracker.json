@@ -10,7 +10,8 @@
     "2210968132",
     "2211704659",
     "2212037961",
-    "2213400724"
+    "2213400724",
+    "2214068396"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -101,6 +102,16 @@
         "Hash Table",
         "String",
         "String Matching"
+      ]
+    },
+    "replace-elements-in-an-array": {
+      "id": "2295",
+      "title": "Replace Elements in an Array",
+      "folderName": "2295-replace-elements-in-an-array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Simulation"
       ]
     }
   }
