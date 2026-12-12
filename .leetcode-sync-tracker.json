@@ -14,7 +14,8 @@
     "2214068396",
     "2214069143",
     "2215163041",
-    "2215165790"
+    "2215165790",
+    "2215275582"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -126,6 +127,14 @@
         "Math",
         "Greedy",
         "Sorting"
+      ]
+    },
+    "count-and-say": {
+      "id": "38",
+      "title": "Count and Say",
+      "folderName": "38-count-and-say",
+      "topics": [
+        "String"
       ]
     }
   }
