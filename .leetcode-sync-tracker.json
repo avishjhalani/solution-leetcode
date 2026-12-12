@@ -12,7 +12,8 @@
     "2212037961",
     "2213400724",
     "2214068396",
-    "2214069143"
+    "2214069143",
+    "2215163041"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -113,6 +114,17 @@
         "Array",
         "Hash Table",
         "Simulation"
+      ]
+    },
+    "maximum-product-of-three-elements-after-one-replacement": {
+      "id": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "folderName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "topics": [
+        "Array",
+        "Math",
+        "Greedy",
+        "Sorting"
       ]
     }
   }
