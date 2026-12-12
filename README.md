@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [38-count-and-say](https://github.com/avishjhalani/solution-leetcode/tree/main/38-count-and-say) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
