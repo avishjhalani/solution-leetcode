@@ -15,7 +15,8 @@
     "2214069143",
     "2215163041",
     "2215165790",
-    "2215275582"
+    "2215275582",
+    "2216001575"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -133,6 +134,14 @@
       "id": "38",
       "title": "Count and Say",
       "folderName": "38-count-and-say",
+      "topics": [
+        "String"
+      ]
+    },
+    "replace-all-digits-with-characters": {
+      "id": "1844",
+      "title": "Replace All Digits with Characters",
+      "folderName": "1844-replace-all-digits-with-characters",
       "topics": [
         "String"
       ]
