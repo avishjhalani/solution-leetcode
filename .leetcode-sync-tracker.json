@@ -17,7 +17,8 @@
     "2215165790",
     "2215275582",
     "2216001575",
-    "2216002062"
+    "2216002062",
+    "2216268444"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -145,6 +146,17 @@
       "folderName": "1844-replace-all-digits-with-characters",
       "topics": [
         "String"
+      ]
+    },
+    "minimum-add-to-make-parentheses-valid": {
+      "id": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "folderName": "921-minimum-add-to-make-parentheses-valid",
+      "topics": [
+        "String",
+        "Stack",
+        "Greedy",
+        "Bracket Sequences"
       ]
     }
   }
