@@ -18,7 +18,8 @@
     "2215275582",
     "2216001575",
     "2216002062",
-    "2216268444"
+    "2216268444",
+    "2216936202"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -157,6 +158,16 @@
         "Stack",
         "Greedy",
         "Bracket Sequences"
+      ]
+    },
+    "count-fertile-pyramids-in-a-land": {
+      "id": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "folderName": "2088-count-fertile-pyramids-in-a-land",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
       ]
     }
   }
