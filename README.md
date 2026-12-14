@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/avishjhalani/solution-leetcode/tree/main/2295-replace-elements-in-an-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -66,6 +68,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
 | ------- |
