@@ -19,7 +19,8 @@
     "2216001575",
     "2216002062",
     "2216268444",
-    "2216936202"
+    "2216936202",
+    "2218457811"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -168,6 +169,15 @@
         "Array",
         "Dynamic Programming",
         "Matrix"
+      ]
+    },
+    "longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+      "id": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "folderName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
       ]
     }
   }
