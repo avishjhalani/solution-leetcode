@@ -20,7 +20,8 @@
     "2216002062",
     "2216268444",
     "2216936202",
-    "2218457811"
+    "2218457811",
+    "2218963543"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -178,6 +179,15 @@
       "topics": [
         "Array",
         "Dynamic Programming"
+      ]
+    },
+    "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+      "id": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "folderName": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "topics": [
+        "Array",
+        "Enumeration"
       ]
     }
   }
