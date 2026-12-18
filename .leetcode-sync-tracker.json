@@ -22,7 +22,8 @@
     "2216936202",
     "2218457811",
     "2218963543",
-    "2218964577"
+    "2218964577",
+    "2220013815"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -189,6 +190,17 @@
       "topics": [
         "Array",
         "Enumeration"
+      ]
+    },
+    "minimum-cost-to-divide-array-into-subarrays": {
+      "id": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "folderName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Prefix Sum",
+        "Li Chao Tree"
       ]
     }
   }
