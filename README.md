@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [38-count-and-say](https://github.com/avishjhalani/solution-leetcode/tree/main/38-count-and-say) |
 | [921-minimum-add-to-make-parentheses-valid](https://github.com/avishjhalani/solution-leetcode/tree/main/921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/avishjhalani/solution-leetcode/tree/main/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
@@ -129,5 +131,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/avishjhalani/solution-leetcode/tree/main/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
