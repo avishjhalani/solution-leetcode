@@ -29,7 +29,8 @@
     "2220322106",
     "2220535956",
     "2220541444",
-    "2220591582"
+    "2220591582",
+    "2220686437"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -236,6 +237,19 @@
       "title": "Maximum Score With Switching and Decay Penalties I",
       "folderName": "101212-maximum-score-with-switching-and-decay-penalties-i",
       "topics": []
+    },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "folderName": "28-find-the-index-of-the-first-occurrence-in-a-string",
+      "topics": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ]
     }
   }
 }
