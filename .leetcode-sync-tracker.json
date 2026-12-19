@@ -23,7 +23,8 @@
     "2218457811",
     "2218963543",
     "2218964577",
-    "2220013815"
+    "2220013815",
+    "2220320400"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -201,6 +202,16 @@
         "Dynamic Programming",
         "Prefix Sum",
         "Li Chao Tree"
+      ]
+    },
+    "check-if-string-is-a-prefix-of-array": {
+      "id": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "folderName": "1961-check-if-string-is-a-prefix-of-array",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "String"
       ]
     }
   }
