@@ -17,6 +17,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -74,6 +78,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/avishjhalani/solution-leetcode/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Li Chao Tree
 |  |
 | ------- |
@@ -118,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 | [38-count-and-say](https://github.com/avishjhalani/solution-leetcode/tree/main/38-count-and-say) |
 | [921-minimum-add-to-make-parentheses-valid](https://github.com/avishjhalani/solution-leetcode/tree/main/921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/avishjhalani/solution-leetcode/tree/main/1844-replace-all-digits-with-characters) |
@@ -129,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 ## Topological Sort
 |  |
@@ -137,6 +147,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/avishjhalani/solution-leetcode/tree/main/3884-first-matching-character-from-both-ends) |
+## Z Algorithm
+|  |
+| ------- |
+| [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
