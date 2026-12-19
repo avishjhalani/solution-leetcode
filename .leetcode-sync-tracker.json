@@ -28,7 +28,8 @@
     "2220320541",
     "2220322106",
     "2220535956",
-    "2220541444"
+    "2220541444",
+    "2220591582"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -228,6 +229,12 @@
       "id": "101241",
       "title": "Count Subarrays With Exactly Two Equal Endpoints",
       "folderName": "101241-count-subarrays-with-exactly-two-equal-endpoints",
+      "topics": []
+    },
+    "maximum-score-with-switching-and-decay-penalties-i": {
+      "id": "101212",
+      "title": "Maximum Score With Switching and Decay Penalties I",
+      "folderName": "101212-maximum-score-with-switching-and-decay-penalties-i",
       "topics": []
     }
   }
