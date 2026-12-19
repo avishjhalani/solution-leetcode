@@ -27,7 +27,8 @@
     "2220320400",
     "2220320541",
     "2220322106",
-    "2220535956"
+    "2220535956",
+    "2220541444"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -221,6 +222,12 @@
       "id": "101254",
       "title": "Sum of Subarray Extremum Ratios I",
       "folderName": "101254-sum-of-subarray-extremum-ratios-i",
+      "topics": []
+    },
+    "count-subarrays-with-exactly-two-equal-endpoints": {
+      "id": "101241",
+      "title": "Count Subarrays With Exactly Two Equal Endpoints",
+      "folderName": "101241-count-subarrays-with-exactly-two-equal-endpoints",
       "topics": []
     }
   }
