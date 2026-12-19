@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Other
 |  |
 | ------- |
+| [101241-count-subarrays-with-exactly-two-equal-endpoints](https://github.com/avishjhalani/solution-leetcode/tree/main/101241-count-subarrays-with-exactly-two-equal-endpoints) |
 | [101254-sum-of-subarray-extremum-ratios-i](https://github.com/avishjhalani/solution-leetcode/tree/main/101254-sum-of-subarray-extremum-ratios-i) |
 ## Prefix Sum
 |  |
