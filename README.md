@@ -86,6 +86,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
+## Other
+|  |
+| ------- |
+| [101254-sum-of-subarray-extremum-ratios-i](https://github.com/avishjhalani/solution-leetcode/tree/main/101254-sum-of-subarray-extremum-ratios-i) |
 ## Prefix Sum
 |  |
 | ------- |
