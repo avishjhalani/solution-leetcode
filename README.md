@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/avishjhalani/solution-leetcode/tree/main/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/avishjhalani/solution-leetcode/tree/main/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/avishjhalani/solution-leetcode/tree/main/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/avishjhalani/solution-leetcode/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
@@ -17,7 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
-## Boyer–Moore String-Search Algorithm
+## BoyerÃ¢ÂÂMoore String-Search Algorithm
 |  |
 | ------- |
 | [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -78,7 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/avishjhalani/solution-leetcode/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
-## Knuth–Morris–Pratt Algorithm
+## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
 |  |
 | ------- |
 | [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -94,6 +95,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/avishjhalani/solution-leetcode/tree/main/2104-sum-of-subarray-ranges) |
 ## Other
 |  |
 | ------- |
@@ -122,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [921-minimum-add-to-make-parentheses-valid](https://github.com/avishjhalani/solution-leetcode/tree/main/921-minimum-add-to-make-parentheses-valid) |
+| [2104-sum-of-subarray-ranges](https://github.com/avishjhalani/solution-leetcode/tree/main/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
