@@ -30,7 +30,8 @@
     "2220535956",
     "2220541444",
     "2220591582",
-    "2220686437"
+    "2220686437",
+    "2221009948"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -247,8 +248,18 @@
         "String",
         "String Matching",
         "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm",
-        "Boyer–Moore String-Search Algorithm"
+        "KnuthâMorrisâPratt Algorithm",
+        "BoyerâMoore String-Search Algorithm"
+      ]
+    },
+    "sum-of-subarray-ranges": {
+      "id": "2104",
+      "title": "Sum of Subarray Ranges",
+      "folderName": "2104-sum-of-subarray-ranges",
+      "topics": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
       ]
     }
   }
