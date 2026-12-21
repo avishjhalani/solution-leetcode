@@ -31,7 +31,8 @@
     "2220541444",
     "2220591582",
     "2220686437",
-    "2221009948"
+    "2221009948",
+    "2221935291"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -248,8 +249,8 @@
         "String",
         "String Matching",
         "Z Algorithm",
-        "KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm",
-        "BoyerÃ¢ÂÂMoore String-Search Algorithm"
+        "KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm",
+        "BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm"
       ]
     },
     "sum-of-subarray-ranges": {
@@ -260,6 +261,15 @@
         "Array",
         "Stack",
         "Monotonic Stack"
+      ]
+    },
+    "check-if-an-original-string-exists-given-two-encoded-strings": {
+      "id": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "folderName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "topics": [
+        "String",
+        "Dynamic Programming"
       ]
     }
   }
