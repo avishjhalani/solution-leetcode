@@ -18,7 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/avishjhalani/solution-leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
-## BoyerÃ¢ÂÂMoore String-Search Algorithm
+## BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm
 |  |
 | ------- |
 | [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avishjhalani/solution-leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avishjhalani/solution-leetcode/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/avishjhalani/solution-leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -79,7 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/avishjhalani/solution-leetcode/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
-## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
+## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [28-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avishjhalani/solution-leetcode/tree/main/28-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [921-minimum-add-to-make-parentheses-valid](https://github.com/avishjhalani/solution-leetcode/tree/main/921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/avishjhalani/solution-leetcode/tree/main/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avishjhalani/solution-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avishjhalani/solution-leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/avishjhalani/solution-leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/avishjhalani/solution-leetcode/tree/main/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/avishjhalani/solution-leetcode/tree/main/3561-resulting-string-after-adjacent-removals) |
