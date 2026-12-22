@@ -32,7 +32,8 @@
     "2220591582",
     "2220686437",
     "2221009948",
-    "2221935291"
+    "2221935291",
+    "2222338987"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -249,8 +250,8 @@
         "String",
         "String Matching",
         "Z Algorithm",
-        "KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm",
-        "BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm"
+        "KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm",
+        "BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore String-Search Algorithm"
       ]
     },
     "sum-of-subarray-ranges": {
@@ -270,6 +271,18 @@
       "topics": [
         "String",
         "Dynamic Programming"
+      ]
+    },
+    "minimum-deletions-for-at-most-k-distinct-characters": {
+      "id": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "folderName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
       ]
     }
   }
