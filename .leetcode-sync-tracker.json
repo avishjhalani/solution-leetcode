@@ -33,7 +33,8 @@
     "2220686437",
     "2221009948",
     "2221935291",
-    "2222338987"
+    "2222338987",
+    "2222344186"
   ],
   "problems": {
     "sort-items-by-groups-respecting-dependencies": {
@@ -250,8 +251,8 @@
         "String",
         "String Matching",
         "Z Algorithm",
-        "KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm",
-        "BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore String-Search Algorithm"
+        "KnuthÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMorrisÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂPratt Algorithm",
+        "BoyerÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore String-Search Algorithm"
       ]
     },
     "sum-of-subarray-ranges": {
