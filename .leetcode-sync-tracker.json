@@ -1,7 +1,8 @@
 {
   "synced_submission_ids": [
     "2228918317",
-    "2228919155"
+    "2228919155",
+    "2229282937"
   ],
   "problems": {
     "find-center-of-star-graph": {
@@ -10,6 +11,15 @@
       "folderName": "1791-find-center-of-star-graph",
       "topics": [
         "Graph Theory"
+      ]
+    },
+    "first-bad-version": {
+      "id": "278",
+      "title": "First Bad Version",
+      "folderName": "278-first-bad-version",
+      "topics": [
+        "Binary Search",
+        "Interactive"
       ]
     }
   }
