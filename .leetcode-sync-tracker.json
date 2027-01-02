@@ -2,7 +2,8 @@
   "synced_submission_ids": [
     "2228918317",
     "2228919155",
-    "2229282937"
+    "2229282937",
+    "2229924879"
   ],
   "problems": {
     "find-center-of-star-graph": {
@@ -20,6 +21,15 @@
       "topics": [
         "Binary Search",
         "Interactive"
+      ]
+    },
+    "second-largest-digit-in-a-string": {
+      "id": "1796",
+      "title": "Second Largest Digit in a String",
+      "folderName": "1796-second-largest-digit-in-a-string",
+      "topics": [
+        "Hash Table",
+        "String"
       ]
     }
   }
